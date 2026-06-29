@@ -149,8 +149,3 @@ This repository only presents a high-level overview of the project for portfolio
 Final Year Project — Information Systems Development
 
 ---
-
-## 📌 Note
-
-This repository is not intended to expose the full implementation.
-It is a public showcase of the project’s concept, architecture, main features and user interface.
