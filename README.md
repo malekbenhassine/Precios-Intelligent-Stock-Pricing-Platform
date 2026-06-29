@@ -1,29 +1,29 @@
-# 🧠 Precios — Intelligent Stock Management & Pricing Platform
+# Precios — Intelligent Stock Management & Pricing Platform
 
 Precios is an intelligent stock management and pricing platform developed as a final year project.
 
-The platform helps businesses make better decisions about **stock management**, **pricing**, **promotions** and **competitor monitoring** by combining web development, data analysis and artificial intelligence.
+The platform helps businesses improve decision-making by combining **stock management**, **sales analysis**, **pricing recommendation**, **competitor monitoring** and **artificial intelligence**.
 
 > The source code is private due to confidentiality requirements.
-> This repository is a public project overview created to present the idea, features, architecture and technologies used.
+> This repository is a public project overview created to present the idea, features, architecture, technologies and screenshots of the platform.
 
 ---
 
-## 🎯 Project Objective
+## Project Objective
 
-Many companies face difficulties in managing stock and pricing decisions because business data is often scattered across different sources.
+Many companies face difficulties when managing stock and pricing decisions because their data is often scattered across different sources.
 
 Common problems include:
 
-* stock rupture
-* overstock
-* slow-moving products
-* manual competitor price analysis
-* pricing decisions without enough data
-* lack of visibility on product performance
-* time-consuming business analysis
+* Stock rupture
+* Overstock
+* Slow-moving products
+* Manual competitor price analysis
+* Pricing decisions without enough data
+* Lack of visibility on product performance
+* Time-consuming business analysis
 
-Precios centralizes business data and provides intelligent recommendations to support better decision-making.
+Precios centralizes business data and provides intelligent recommendations to support better decisions.
 
 ---
 
@@ -34,7 +34,7 @@ Precios centralizes business data and provides intelligent recommendations to su
 * Product tracking
 * Stock quantity monitoring
 * Stock risk detection
-* Overstock and rupture alerts
+* Rupture and overstock alerts
 * Slow-moving product analysis
 
 ### 📊 Sales Analysis
@@ -126,15 +126,13 @@ This architecture improves maintainability, scalability and separation of respon
 
 ## 📸 Screenshots
 
-Screenshots can be added after removing or blurring any sensitive information.
+### AI Pricing Recommendation
 
-Example:
+### AI Stock Recommendation
 
-```md
-![Dashboard](./assets/screenshots/dashboard.png)
-![Product Details](./assets/screenshots/product-details.png)
-![AI Recommendation](./assets/screenshots/ai-recommendation.png)
-```
+### Pricing Dashboard
+
+### Scraping Module
 
 ---
 
@@ -149,3 +147,10 @@ This repository only presents a high-level overview of the project for portfolio
 ## 👨‍💻 Project Type
 
 Final Year Project — Information Systems Development
+
+---
+
+## 📌 Note
+
+This repository is not intended to expose the full implementation.
+It is a public showcase of the project’s concept, architecture, main features and user interface.
